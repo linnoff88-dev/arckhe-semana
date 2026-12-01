@@ -37,7 +37,7 @@ Depois: `python3 semana.py gerar` (com o mesmo --ate/--de).
 ## Vitórias (3)
 - ARCKHÉ (exemplo) — publicou o atende-leads rodando de verdade: lead do WhatsApp passado ao colaborador livre pelo Telegram — https://www.youtube.com/watch?v=bMwjDNLEeEA
 - ARCKHÉ (exemplo) — publicou o kit Lance sua Startup: um agente preenche os formulários de 50+ sites de lançamento — https://www.youtube.com/watch?v=Zk3NfXRPrgM
-- ARCKHÉ (exemplo) — publicou a Escada do Negócio com IA: 13 negócios com nota e o teste para achar o seu degrau — https://linnoff88-dev.github.io/arckhe-/guia/escada/
+- ARCKHÉ (exemplo) — publicou a Escada do Negócio com IA: 13 negócios com nota e o teste para achar o seu degrau — https://linnoff88-dev.github.io/arckhe-semana-arckhe/arckhe-/guia/escada/
 
 ## Ajudantes (0)
 

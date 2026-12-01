@@ -550,9 +550,9 @@ def a(link, texto=None):
 
 
 PAGINA_CSS = """
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb-ink:#1a1206;--sky:#38bdf8;--ok:#7CE0C6}
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f6f7f9;--bg2:#eceef2;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--sky:#0369a1;--ok:#0E6B55}}
-:root[data-theme="light"]{--bg:#f6f7f9;--bg2:#eceef2;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--sky:#0369a1;--ok:#0E6B55}
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;--amb-ink:#1a1206;--sky:#697B93;--ok:#7CE0C6}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#0a0a14;--bg2:#14141f;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#AA85B1;--sky:#697B93;--ok:#0E6B55}}
+:root[data-theme="light"]{--bg:#0a0a14;--bg2:#14141f;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#AA85B1;--sky:#697B93;--ok:#0E6B55}
 *{box-sizing:border-box}html,body{margin:0}
 body{background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif}
 a{color:var(--amb);overflow-wrap:anywhere}
@@ -698,8 +698,8 @@ def html_email(ed, cfg, jan, chegou, vitorias, ajudantes):
                  else f"<p>{e(cfg.get('ajudantes_vazio', 'Ranking desta semana ainda vazio.'))}</p>")
     corpo.append(f'<p style="margin-top:32px;color:#5b5b68;font-size:13px">{e(nome)} · {link(cfg.get("link", ""))}</p>')
     return (f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>Semana {e(nome)}</title></head><body style="margin:0;background:#f6f7f9">'
-            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f6f7f9"><tr><td align="center" style="padding:20px 12px">'
+            f'<title>Semana {e(nome)}</title></head><body style="margin:0;background:#0a0a14">'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0a0a14"><tr><td align="center" style="padding:20px 12px">'
             f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #e1e3ea;border-radius:14px">'
             f'<tr><td style="padding:24px 22px;font:16px/1.6 Arial,sans-serif;color:#1a1a22">{"".join(corpo)}</td></tr></table>'
             f'</td></tr></table></body></html>\n')

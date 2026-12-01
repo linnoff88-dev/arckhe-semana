@@ -1,6 +1,6 @@
 # semana-ARCKHÉ — a week without overload
 
-[![semana-ARCKHÉ](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![semana-ARCKHÉ](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana-arckhe/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ semana-ARCKHÉ is a free kit for anyone who runs a community (Telegram group, Wh
 
 ## 📖 User guide
 
-Complete guide (the method + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (the method + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-semana-arckhe/arckhe-/guia/en/**
 
 ## The process, from start to finish
 

@@ -6,7 +6,7 @@ Saíram 26 publicações no ARCKHÉ nesta semana. Você nêo precisa de todas. P
 Responda as 6 perguntas da Escada do Negócio com IA e escolha UM negócio para começar
 Por quê: Entre 13 negócios com IA, quem tenta todos nêo termina nenhum; o teste aponta o degrau que combina com o que você já sabe fazer.
 Pronto quando: Você termina com um negócio escolhido e a oferta pronta dele na tela: a frase para vender, o primeiro cliente para procurar e o próximo degrau.
-Comece aqui: https://linnoff88-dev.github.io/arckhe-/guia/escada/
+Comece aqui: https://linnoff88-dev.github.io/arckhe-semana-arckhe/arckhe-/guia/escada/
 
 2) SEU CASO → SEU CAMINHO
 • Usa ChatGPT no dia a dia → Todas as ferramentas do ChatGPT https://www.youtube.com/watch?v=jJfbTchWmT4
@@ -18,7 +18,7 @@ Comece aqui: https://linnoff88-dev.github.io/arckhe-/guia/escada/
 3) VITÓRIAS DA COMUNIDADE
 • ARCKHÉ (exemplo) — publicou o atende-leads rodando de verdade: lead do WhatsApp passado ao colaborador livre pelo Telegram https://www.youtube.com/watch?v=bMwjDNLEeEA
 • ARCKHÉ (exemplo) — publicou o kit Lance sua Startup: um agente preenche os formulários de 50+ sites de lançamento https://www.youtube.com/watch?v=Zk3NfXRPrgM
-• ARCKHÉ (exemplo) — publicou a Escada do Negócio com IA: 13 negócios com nota e o teste para achar o seu degrau https://linnoff88-dev.github.io/arckhe-/guia/escada/
+• ARCKHÉ (exemplo) — publicou a Escada do Negócio com IA: 13 negócios com nota e o teste para achar o seu degrau https://linnoff88-dev.github.io/arckhe-semana-arckhe/arckhe-/guia/escada/
 
 4) O QUE CHEGOU (26 na semana)
 • 07/11 Árvore genealógica com IA https://www.youtube.com/watch?v=v5cNF_fnABk
