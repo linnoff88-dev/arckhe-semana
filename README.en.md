@@ -53,7 +53,7 @@ python3 semana.py gerar
 | Tema | Data | Estado |
 |---|---|---|
 | Aula: o primeiro agente | 05/11/2026 | publicado 05/11/2026 — https://exemplo.com/aula |
-| Guia do backup | 06/11/2026 | em produçêo |
+| Guia do backup | 06/11/2026 | em produção |
 ```
 
 Python 3 standard library only (no `pip install`). On Windows, replace `python3` with `py`.
@@ -84,7 +84,7 @@ Telegram text is counted the way Telegram counts it (UTF-16 units: an emoji coun
 
 ## Real example: the ARCKHÉ week (Nov 1–8, 2026)
 
-In [`exemplos/2026-11-08/`](exemplos/2026-11-08/): `publicados.md` (clean copy of the week), `rascunho.md`, `telegram.md`, `email.html`, `pagina.html`, and screenshots at 1440 px and 390 px. The kit comes configured for ARCKHÉ (it reads ARCKHÉ’s video production table); change `config.json` for your community.
+In [`exemplos/2026-11-08/`](exemplos/2026-11-08/): `publicados.md` (clean copy of the week), `rascunho.md`, `telegram.md`, `email.html`, `pagina.html`, and screenshots at 1440 px and 390 px. The kit comes configured for ARCKHÉ (it reads ARCKHɒs video production table); change `config.json` for your community.
 
 - Table read (Nov 8, 2026): 90 rows, 50 published with a date, **26 during the week**.
 - The one thing: *Answer the 6 questions in the AI Business Ladder and choose ONE business to start with.* (in Portuguese in the example)
