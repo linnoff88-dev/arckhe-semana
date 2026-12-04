@@ -1,6 +1,6 @@
 # semana-arckhe — a semana sem sobrecarga
 
-[![semana-arckhe](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana-arckhe/semana-arckhe/guia/)
+[![semana-arckhe](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ O semana-arckhe é um kit gratuito para quem cuida de uma comunidade (grupo de T
 
 ## 📖 Guia de uso
 
-Guia completo (o método + passo a passo): **https://linnoff88-dev.github.io/arckhe-semana-arckhe/semana-arckhe/guia/**
+Guia completo (o método + passo a passo): **https://linnoff88-dev.github.io/arckhe-semana/**
 
 ## O processo, do início ao fim
 
@@ -115,4 +115,4 @@ python3 semana.py gerar    --de 2026-11-01 --ate 2026-11-08 --saida exemplos
 
 ## Licença
 
-MIT. Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-semana-inema).
+MIT. Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-semana).

@@ -1,6 +1,6 @@
 # semana-ARCKHÉ — la semana sin sobrecarga
 
-[![semana-ARCKHÉ](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana-arckhe/arckhe-/guia/es/)
+[![semana-ARCKHÉ](https://linnoff88-dev.github.io/arckhe-semana/guia/)](https://linnoff88-dev.github.io/arckhe-semana/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ semana-ARCKHÉ es un kit gratuito para quienes cuidan una comunidad (grupo de Te
 
 ## 📖 Guía de uso
 
-Guía completa (el método + paso a paso): **https://linnoff88-dev.github.io/arckhe-semana-arckhe/arckhe-/guia/es/**
+Guía completa (el método + paso a paso): **https://linnoff88-dev.github.io/arckhe-semana/guia/es/**
 
 ## El proceso, de principio a fin
 
