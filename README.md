@@ -1,12 +1,12 @@
-# semana-inema — a semana sem sobrecarga
+# semana-arckhe — a semana sem sobrecarga
 
-[![semana-inema](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana/guia/)
+[![semana-arckhe](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-O semana-inema é um kit gratuito para quem cuida de uma comunidade (grupo de Telegram, WhatsApp, turma, lista de e-mail). Toda semana ele lê o que saiu de novo nas suas fontes e monta uma edição curta com sete partes: a única coisa a fazer, o caminho para cada caso, as vitórias dos membros, o que chegou, o que pode ignorar, onde pedir ajuda e quem mais ajudou. Sai em três formatos: mensagem de Telegram, e-mail e página. Precisa só de Python no computador; nada é publicado sozinho.
+O semana-arckhe é um kit gratuito para quem cuida de uma comunidade (grupo de Telegram, WhatsApp, turma, lista de e-mail). Toda semana ele lê o que saiu de novo nas suas fontes e monta uma edição curta com sete partes: a única coisa a fazer, o caminho para cada caso, as vitórias dos membros, o que chegou, o que pode ignorar, onde pedir ajuda e quem mais ajudou. Sai em três formatos: mensagem de Telegram, e-mail e página. Precisa só de Python no computador; nada é publicado sozinho.
 
 > Sua comunidade não precisa de mais conteúdo. Precisa saber o que fazer.
 
@@ -35,7 +35,7 @@ Para uma semana que não termina hoje, passe as datas nos passos 4 e 7: `--ate A
 
 ```bash
 git clone https://github.com/linnoff88-dev/arckhe-semana.git
-cd semana-inema
+cd semana-arckhe
 python3 -m unittest discover -s tests
 python3 semana.py gerar --config config.exemplo.json --de 2026-11-01 --ate 2026-11-08
 ```

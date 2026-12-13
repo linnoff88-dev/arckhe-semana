@@ -636,7 +636,7 @@ def html_pagina(ed, cfg, jan, chegou, vitorias, ajudantes):
         aj = f"<p class=\"vazio\">{e(cfg.get('ajudantes_vazio', 'Ranking desta semana ainda vazio: anote em ajudantes.md quem respondeu dúvidas no grupo.'))}</p>"
     S.append(f"""<section id="ajudou"><h2><span class="n">7</span>Quem mais ajudou</h2>{aj}</section>""")
     S.append(f"""<footer>{e(nome)} · {a(cfg.get('link', ''), cfg.get('link', '').replace('https://', ''))}<br>
-Feito com o kit semana-inema · gerado em {dt.date.today().strftime('%d/%m/%Y')}</footer></div></body></html>""")
+Feito com o kit semana-arckhe · gerado em {dt.date.today().strftime('%d/%m/%Y')}</footer></div></body></html>""")
     return "\n".join(S) + "\n"
 
 

@@ -1,10 +1,10 @@
-# CLAUDE.md — semana-inema
+# CLAUDE.md — semana-arckhe
 
 Kit que monta o post semanal de uma comunidade ("a semana sem sobrecarga"): `semana.py rascunho` → escolha em `edicao.md` → `semana.py gerar` (telegram.md ≤ 4.096 UTF-16, email.html, pagina.html). Só stdlib, sem rede, não publica nada.
 
 ## Regras do projeto
 
-- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>` (repo `linnoff88-dev/semana-inema`).
+- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>` (repo `linnoff88-dev/semana-arckhe`).
 - Testes: `python3 -m unittest discover -s tests` — sem rede, sem ler nada fora de `tests/`. Mudou o parser ou a divisão do Telegram → teste junto.
 - Nunca inventar vitória, ajudante ou membro. Exemplo ARCKHÉ AI = só entregas reais do próprio ARCKHÉ AI, marcadas "(exemplo)".
 - O kit não envia, não posta e não lê conversas. Publicar é sempre do moderador.

@@ -32,9 +32,9 @@
       "tipo": "git_log",
       "nome": "Commits dos projetos",
       "ativo": false,
-      "repos": ["~/projetos/semana-inema"],
+      "repos": ["~/projetos/semana-arckhe"],
       "ignorar_prefixos": ["handoff:", "wip", "merge"],
-      "link_repo": {"semana-inema": "https://github.com/linnoff88-dev/arckhe-semana"}
+      "link_repo": {"semana-arckhe": "https://github.com/linnoff88-dev/arckhe-semana"}
     },
     {
       "tipo": "feed",

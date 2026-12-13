@@ -1,12 +1,12 @@
-# semana-inema — a week without overload
+# semana-arckhe — a week without overload
 
-[![semana-inema](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana/guia/en/)
+[![semana-arckhe](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-semana-inema is a free kit for anyone who runs a community (Telegram group, WhatsApp group, class, email list). Every week, it reads what’s new in your sources and puts together a short edition with seven parts: the one thing to do, a path for each case, members’ wins, what’s new, what you can ignore, where to ask for help, and who helped the most. It comes in three formats: Telegram message, email, and webpage. You only need Python on your computer; nothing is published automatically.
+semana-arckhe is a free kit for anyone who runs a community (Telegram group, WhatsApp group, class, email list). Every week, it reads what’s new in your sources and puts together a short edition with seven parts: the one thing to do, a path for each case, members’ wins, what’s new, what you can ignore, where to ask for help, and who helped the most. It comes in three formats: Telegram message, email, and webpage. You only need Python on your computer; nothing is published automatically.
 
 > Your community doesn’t need more content. It needs to know what to do.
 
@@ -35,7 +35,7 @@ For a week that doesn’t end today, pass the dates in steps 4 and 7: `--ate YYY
 
 ```bash
 git clone https://github.com/linnoff88-dev/arckhe-semana.git
-cd semana-inema
+cd semana-arckhe
 python3 -m unittest discover -s tests
 python3 semana.py gerar --config config.exemplo.json --de 2026-11-01 --ate 2026-11-08
 ```

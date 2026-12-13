@@ -1,6 +1,6 @@
 # Pedido: escolher a única coisa da semana
 
-Cole o texto abaixo no Claude Code ou no Codex, aberto na pasta do kit (`semana-inema`),
+Cole o texto abaixo no Claude Code ou no Codex, aberto na pasta do kit (`semana-arckhe`),
 depois de rodar `python3 semana.py rascunho`. O `edicao.md` que vem no kit é o exemplo do ARCKHÉ AI: este pedido escreve por cima dele. Troque o que está entre [colchetes].
 
 ---
