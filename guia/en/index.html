@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>semana-inema — the week without overload</title>
 <meta name="description" content="An open kit for creating your community’s weekly update: what to focus on, members’ wins, and what you can ignore, for Telegram, email, and web.">
-<meta property="og:image" content="https://inematds.github.io/semana-inema/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/semana-inema/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/semana-inema/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/semana-inema/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-semana/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-semana/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-semana/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-semana/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -40,8 +41,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:980px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -86,7 +87,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
@@ -109,9 +110,7 @@
   <a class="brand" href="#top"><span class="emoji">🗓️</span> semana-inema</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">The method</a>
@@ -120,7 +119,7 @@
     <a class="sec" href="#exemplos">Example</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/semana-inema" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-semana" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,7 +132,7 @@
       <p class="lead">One post a week with the one thing to do, members’ wins, and what they can ignore. The kit puts together the Telegram post, email, and page. You choose and paste.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/semana-inema" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-semana" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-en.jpg" alt="Banner: a week without overload — your community doesn’t need more content, it needs to know what to do"></figure>
@@ -214,7 +213,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download the kit</h3>
     <p>Creates the <code>semana-inema</code> folder with everything inside and enters it.</p>
-<pre><span class="k">git clone https://github.com/inematds/semana-inema.git</span>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-semana.git</span>
 <span class="k">cd semana-inema</span></pre>
   </div></div>
 
@@ -226,7 +225,7 @@
 
   <div class="step"><div class="b">3</div><div>
     <h3>See the finished example in action</h3>
-    <p><code>config.exemplo.json</code> reads a copy of an INEMA week included in the kit (<code>exemplos/2026-11-08/publicados.md</code>). This lets you see all three outputs before changing anything. The files go in <code>saida-exemplo/2026-11-08/</code>, separate from your edition.</p>
+    <p><code>config.exemplo.json</code> reads a copy of an ARCKHÉ AI week included in the kit (<code>exemplos/2026-11-08/publicados.md</code>). This lets you see all three outputs before changing anything. The files go in <code>saida-exemplo/2026-11-08/</code>, separate from your edition.</p>
 <pre><span class="k">python3 semana.py gerar --config config.exemplo.json --de 2026-11-01 --ate 2026-11-08</span></pre>
   </div></div>
 
@@ -242,8 +241,8 @@
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
-    <h3>Replace INEMA with your community</h3>
-    <p>The <code>config.json</code> included in the kit is set up for INEMA. Switch to the generic template, which already reads your <code>publicados.md</code> (on Windows, use <code>copy</code> instead of <code>cp</code>):</p>
+    <h3>Replace ARCKHÉ AI with your community</h3>
+    <p>The <code>config.json</code> included in the kit is set up for ARCKHÉ AI. Switch to the generic template, which already reads your <code>publicados.md</code> (on Windows, use <code>copy</code> instead of <code>cp</code>):</p>
 <pre><span class="k">cp config.modelo.json config.json</span></pre>
     <p>Then open <code>config.json</code> in a text editor and change only these three lines: the community name, the link, and the help text (the text shown in the "Need help?" section). Keep the quotation marks and commas as they are; if something breaks, the kit tells you which line contains the error.</p>
 <pre>"comunidade": "My Community",
@@ -253,7 +252,7 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Record wins and helpers during the week</h3>
-    <p>Open <code>vitorias.md</code> and <code>ajudantes.md</code>, delete the INEMA example lines, and write one line per person. Ask permission before naming anyone. The helper ranking is optional; if empty, it appears empty.</p>
+    <p>Open <code>vitorias.md</code> and <code>ajudantes.md</code>, delete the ARCKHÉ AI example lines, and write one line per person. Ask permission before naming anyone. The helper ranking is optional; if empty, it appears empty.</p>
 <pre>- Member name — published their first AI-built website — https://link-do-site
 - Member name — 12 replies — helped 3 people open the terminal</pre>
       <p>The first line is the format for <code>vitorias.md</code>; the second is for <code>ajudantes.md</code> (the first number on the line determines the ranking order).</p>
@@ -263,7 +262,7 @@
     <h3>Build the draft and choose the one thing</h3>
     <p>The draft reads the sources from the last 7 days (through today) and saves <code>saida/&lt;data&gt;/rascunho.md</code>. For another week, use <code>--ate</code> (last day) and, if you want, <code>--de</code> (first day).</p>
 <pre><span class="k">python3 semana.py rascunho</span></pre>
-    <p>Then write <code>edicao.md</code>. The kit includes the INEMA example; your edition will overwrite it. With an agent: open <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> or <a href="https://github.com/openai/codex" target="_blank" rel="noopener">Codex</a> (AI assistants that work in your computer's folder) inside the kit folder and paste in the text from <code>prompts/escolher-a-unica-coisa.md</code>; it reads the draft and chooses based on the criterion "1 working result." Without an agent: fill it in by hand using this format (the same template is at the end of the draft). Read the result before proceeding: the decision is yours.</p>
+    <p>Then write <code>edicao.md</code>. The kit includes the ARCKHÉ AI example; your edition will overwrite it. With an agent: open <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> or <a href="https://github.com/openai/codex" target="_blank" rel="noopener">Codex</a> (AI assistants that work in your computer's folder) inside the kit folder and paste in the text from <code>prompts/escolher-a-unica-coisa.md</code>; it reads the draft and chooses based on the criterion "1 working result." Without an agent: fill it in by hand using this format (the same template is at the end of the draft). Read the result before proceeding: the decision is yours.</p>
 <pre># Weekly edition
 
 ## The one thing
@@ -292,10 +291,10 @@ link: https://exemplo.com/aula
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Real example</span>
-  <h2>The INEMA week, November 1–8, 2026</h2>
-  <p class="sub">The kit ran against INEMA’s production table. Of the table’s 90 rows, 50 were marked as published and dated; 26 fell within the week and became “What arrived.” The one thing chosen was: answer the 6 questions in the AI Business Ladder (“Escada do Negócio com IA”) and choose a business to get started. The Telegram post was 3,671 characters long and fit in a single message. The example’s wins are INEMA’s own deliverables, marked as examples, and the helpers ranking was left empty: the kit doesn’t make up names. To recreate this example on your computer, use step 3 of the guide.</p>
+  <h2>The ARCKHÉ AI week, November 1–8, 2026</h2>
+  <p class="sub">The kit ran against ARCKHÉ AI’s production table. Of the table’s 90 rows, 50 were marked as published and dated; 26 fell within the week and became “What arrived.” The one thing chosen was: answer the 6 questions in the AI Business Ladder (“Escada do Negócio com IA”) and choose a business to get started. The Telegram post was 3,671 characters long and fit in a single message. The example’s wins are ARCKHÉ AI’s own deliverables, marked as examples, and the helpers ranking was left empty: the kit doesn’t make up names. To recreate this example on your computer, use step 3 of the guide.</p>
   <div class="ex">
-    <figure><img src="../assets/exemplo-pagina.jpg" alt="Week page on a computer: the one thing, your case and your path, wins" loading="lazy"><figcaption>The week page on a computer (1440 px). Complete files at <a href="https://github.com/inematds/semana-inema/tree/main/exemplos/2026-11-08" target="_blank" rel="noopener">exemplos/2026-11-08</a>.</figcaption></figure>
+    <figure><img src="../assets/exemplo-pagina.jpg" alt="Week page on a computer: the one thing, your case and your path, wins" loading="lazy"><figcaption>The week page on a computer (1440 px). Complete files at <a href="https://github.com/linnoff88-dev/arckhe-semana/tree/main/exemplos/2026-11-08" target="_blank" rel="noopener">exemplos/2026-11-08</a>.</figcaption></figure>
     <figure><img src="../assets/exemplo-celular.jpg" alt="The same page on a phone, with no horizontal scrolling" loading="lazy"><figcaption>The same page on a phone (390 px): the table becomes a list and nothing overflows horizontally.</figcaption></figure>
   </div>
 </div></section>
@@ -314,8 +313,8 @@ link: https://exemplo.com/aula
   <div class="wrap">
     <div class="pill">Python 3 (standard library only)</div><div class="pill">Markdown</div><div class="pill">HTML</div>
     <p style="margin-top:18px">semana-inema · MIT license ·
-      <a href="https://github.com/inematds/semana-inema">github.com/inematds/semana-inema</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-semana">github.com/linnoff88-dev/arckhe-semana</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 <script>

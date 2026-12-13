@@ -1,6 +1,6 @@
 # semana-inema — a semana sem sobrecarga
 
-[![semana-inema](guia/assets/banner.jpg)](https://inematds.github.io/semana-inema/guia/)
+[![semana-inema](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-semana/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ O semana-inema é um kit gratuito para quem cuida de uma comunidade (grupo de Te
 
 ## 📖 Guia de uso
 
-Guia completo (o método + passo a passo): **https://inematds.github.io/semana-inema/guia/**
+Guia completo (o método + passo a passo): **https://linnoff88-dev.github.io/arckhe-semana/guia/**
 
 ## O processo, do início ao fim
 
@@ -20,7 +20,7 @@ Quem faz: 🧠 o moderador (você) · ⚙️ o script · 🤖 um agente (Claude 
 
 | # | Passo | Comando / arquivo | Quem |
 |---|---|---|---|
-| 1 | Ver o exemplo pronto (lê a cópia da semana do INEMA que vem no kit) | `python3 semana.py gerar --config config.exemplo.json --de 2026-11-01 --ate 2026-11-08` | ⚙️ |
+| 1 | Ver o exemplo pronto (lê a cópia da semana do ARCKHÉ AI que vem no kit) | `python3 semana.py gerar --config config.exemplo.json --de 2026-11-01 --ate 2026-11-08` | ⚙️ |
 | 2 | Configurar uma vez: nome, link, plantão (o texto da seção "Travou?") e a sua tabela de publicados | `cp config.modelo.json config.json`, depois `config.json` e `publicados.md` | 🧠 |
 | 3 | Durante a semana, anotar vitórias e quem ajudou (com licença das pessoas) | `vitorias.md`, `ajudantes.md` | 🧠 |
 | 4 | Juntar o que chegou na semana e montar o rascunho | `python3 semana.py rascunho` → `saida/<data>/rascunho.md` | ⚙️ |
@@ -34,7 +34,7 @@ Para uma semana que não termina hoje, passe as datas nos passos 4 e 7: `--ate A
 ## Começar
 
 ```bash
-git clone https://github.com/inematds/semana-inema.git
+git clone https://github.com/linnoff88-dev/arckhe-semana.git
 cd semana-inema
 python3 -m unittest discover -s tests
 python3 semana.py gerar --config config.exemplo.json --de 2026-11-01 --ate 2026-11-08
@@ -72,7 +72,7 @@ Só biblioteca padrão do Python 3 (nada de `pip install`). No Windows, troque `
 
 | tipo | O que lê | Campos |
 |---|---|---|
-| `tabela_md` | Tabela Markdown de publicações. Entra a linha cujo estado começa com a palavra de `so_com` (no INEMA, "publicad", que vale para publicado e publicada; em inglês, "published"); a data é a escrita depois dessa palavra (dd/mm ou dd/mm/aaaa) ou, se faltar, a da coluna de data. Linhas sem data ficam de fora e são contadas. | `caminho`, `coluna_titulo`, `coluna_data`, `coluna_estado`, `so_com`, `padrao_id_youtube` (opcional) |
+| `tabela_md` | Tabela Markdown de publicações. Entra a linha cujo estado começa com a palavra de `so_com` (no ARCKHÉ AI, "publicad", que vale para publicado e publicada; em inglês, "published"); a data é a escrita depois dessa palavra (dd/mm ou dd/mm/aaaa) ou, se faltar, a da coluna de data. Linhas sem data ficam de fora e são contadas. | `caminho`, `coluna_titulo`, `coluna_data`, `coluna_estado`, `so_com`, `padrao_id_youtube` (opcional) |
 | `git_log` | Commits dos repositórios listados, na janela da semana (sem merges). | `repos`, `ignorar_prefixos`, `link_repo` |
 | `feed` | Arquivo salvo no disco: JSON (`titulo`/`data`/`link`) ou RSS/Atom. URL não é lida (o kit não usa rede). | `caminho` |
 
@@ -82,14 +82,14 @@ Cada fonte liga e desliga com `"ativo": true/false`.
 
 O texto do Telegram é contado como o Telegram conta (unidades UTF-16: emoji vale 2). Se passar de 4.096, o kit divide em `telegram.md`, `telegram-2.md`… cortando de preferência no início de uma seção. O teste `tests/test_semana.py` confere que nenhuma parte passa do limite e que nada se perde.
 
-## Exemplo real: a semana do INEMA (01 a 08/11/2026)
+## Exemplo real: a semana do ARCKHÉ AI (01 a 08/11/2026)
 
-Em [`exemplos/2026-11-08/`](exemplos/2026-11-08/): `publicados.md` (cópia limpa da semana), `rascunho.md`, `telegram.md`, `email.html`, `pagina.html` e prints em 1440 px e 390 px. O kit vem configurado para o INEMA (lê a tabela de produções de vídeo do INEMA); troque o `config.json` para a sua comunidade.
+Em [`exemplos/2026-11-08/`](exemplos/2026-11-08/): `publicados.md` (cópia limpa da semana), `rascunho.md`, `telegram.md`, `email.html`, `pagina.html` e prints em 1440 px e 390 px. O kit vem configurado para o ARCKHÉ AI (lê a tabela de produções de vídeo do ARCKHÉ AI); troque o `config.json` para a sua comunidade.
 
 - Tabela lida (08/11/2026): 90 linhas, 50 publicadas com data, **26 na semana**.
 - A única coisa: *Responda as 6 perguntas da Escada do Negócio com IA e escolha UM negócio para começar.*
 - Telegram: 3.671 caracteres, 1 mensagem.
-- Vitórias do exemplo: entregas do próprio INEMA, marcadas "(exemplo)". Ajudantes: vazio (o kit não inventa nomes).
+- Vitórias do exemplo: entregas do próprio ARCKHÉ AI, marcadas "(exemplo)". Ajudantes: vazio (o kit não inventa nomes).
 
 Comandos usados:
 
@@ -103,16 +103,16 @@ python3 semana.py gerar    --de 2026-11-01 --ate 2026-11-08 --saida exemplos
 | Arquivo | Para quê |
 |---|---|
 | `semana.py` | o script (rascunho e gerar) |
-| `config.json` | comunidade, link, plantão, fontes (vem com o INEMA, que lê a tabela interna de produções) |
+| `config.json` | comunidade, link, plantão, fontes (vem com o ARCKHÉ AI, que lê a tabela interna de produções) |
 | `config.exemplo.json` | roda o exemplo em qualquer clone (lê `exemplos/2026-11-08/publicados.md`) |
 | `config.modelo.json` | modelo genérico para a sua comunidade (lê `publicados.md`); copie por cima do `config.json` |
 | `vitorias.md`, `ajudantes.md` | o que o moderador anota na semana |
-| `edicao.md` | a escolha da semana (única coisa, seu caso, pode ignorar); a que vem no kit é o exemplo do INEMA |
+| `edicao.md` | a escolha da semana (única coisa, seu caso, pode ignorar); a que vem no kit é o exemplo do ARCKHÉ AI |
 | `prompts/escolher-a-unica-coisa.md` | pedido pronto para o Claude Code ou o Codex |
 | `tests/` | testes sem rede (`python3 -m unittest discover -s tests`) |
-| `exemplos/` | a edição real do INEMA |
+| `exemplos/` | a edição real do ARCKHÉ AI |
 | `guia/` | página de apresentação e guia (PT/EN/ES) |
 
 ## Licença
 
-MIT. Feito pelo [INEMA.CLUB](https://inema.club).
+MIT. Feito pelo [ARCKHÉ AI](https://arckhe).

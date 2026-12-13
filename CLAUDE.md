@@ -4,12 +4,12 @@ Kit que monta o post semanal de uma comunidade ("a semana sem sobrecarga"): `sem
 
 ## Regras do projeto
 
-- Autor dos commits: `inematds <inematds@gmail.com>` (repo `inematds/semana-inema`).
+- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>` (repo `linnoff88-dev/semana-inema`).
 - Testes: `python3 -m unittest discover -s tests` — sem rede, sem ler nada fora de `tests/`. Mudou o parser ou a divisão do Telegram → teste junto.
-- Nunca inventar vitória, ajudante ou membro. Exemplo INEMA = só entregas reais do próprio INEMA, marcadas "(exemplo)".
+- Nunca inventar vitória, ajudante ou membro. Exemplo ARCKHÉ AI = só entregas reais do próprio ARCKHÉ AI, marcadas "(exemplo)".
 - O kit não envia, não posta e não lê conversas. Publicar é sempre do moderador.
 - Projeto sem fonte: não citar material de referência, autor ou comunidade de onde a ideia veio (README, guia, commits).
-- Guia em `guia/` PT + `guia/en/` + `guia/es/`; tradução pelo `inema-traduz`; mudou o PT, retraduzir o trecho nos dois.
+- Guia em `guia/` PT + `guia/en/` + `guia/es/`; tradução pelo `arckhe-traduz`; mudou o PT, retraduzir o trecho nos dois.
 - Página e guia sem rolagem lateral: medir `scrollWidth` de 360 a 1920 px antes do push.
 
 ## Self-learning

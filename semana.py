@@ -132,7 +132,7 @@ def ler_tabela_md(texto, fonte):
     Regras:
     - só vale a tabela que tem a coluna `coluna_titulo` no cabeçalho; linhas acima dele são ignoradas;
     - só entra linha cuja 1ª parte do estado (antes de " — ", ":" ou ";") tem a palavra de `so_com`
-      (INEMA: "publicad", que casa publicado/publicada; em inglês, use "published");
+      (ARCKHÉ AI: "publicad", que casa publicado/publicada; em inglês, use "published");
     - data = a data escrita depois dessa palavra (dd/mm ou dd/mm/aaaa); se não houver, a data da coluna_data;
       ano que falta vem da coluna_data; sem data nenhuma → contada como "sem data" e fica de fora.
     """
